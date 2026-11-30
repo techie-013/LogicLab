@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/techie-013/LogicLab/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/techie-013/LogicLab/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/techie-013/LogicLab/tree/master/0066-plus-one) |
+| [0084-largest-rectangle-in-histogram](https://github.com/techie-013/LogicLab/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/techie-013/LogicLab/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/techie-013/LogicLab/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/techie-013/LogicLab/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/techie-013/LogicLab/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/techie-013/LogicLab/tree/master/0084-largest-rectangle-in-histogram) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -234,4 +236,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/techie-013/LogicLab/tree/master/0238-product-of-array-except-self) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/techie-013/LogicLab/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/techie-013/LogicLab/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
