@@ -1,26 +1,41 @@
+/*class Solution {
+public:
+    double myPow(double x, int n) {
+        double result=1.0;
+        long long power=n;
+        if(power<0){
+            power=-power;
+        }
+        for(long long i=0;i<power;i++){
+            result=result*x;
+        }
+         if(n < 0) {
+            result = 1.0 / result;
+        }
+        return result;
+    }
+};*/
 class Solution {
 public:
     double myPow(double x, int n) {
-        if(n == 0) return 1.0;
-        if(x == 0 ) return 0.0;
-        if(x == 1) return 1.0;
-        if(x == -1 && n%2 ==0)return 1.0;
-        if (x== -1 && n%2 != 0) return -1.0;
+        long long power = n;
+        long double base = x;
+        long double result = 1.0;
 
-        long binform=n;
-        if(n<0){
-            x=1/x;
-            binform= -binform;
+        if(power < 0) {
+            power = -power;
+            base = 1.0 / base;
         }
-        double ans = 1;
-        while(binform>0){
-            if(binform % 2 ==1){
-                ans *= x;
+
+        while(power > 0) {
+            if(power % 2 == 1) {
+                result *= base;
             }
-            x*=x;
-            binform /= 2;
+
+            base *= base;
+            power /= 2;
         }
-    return ans;
-        
+
+        return (double)result;
     }
 };
